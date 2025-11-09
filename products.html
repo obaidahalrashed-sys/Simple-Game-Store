@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/shared-css/header.css"> 
+    <link rel="stylesheet" href="styles/shared-css/footer.css">
+    <link rel="stylesheet" href="styles/products-styles/products.css">
+    <link rel="icon" href="images/logos/logo.png" type="image/x-icon">
+    <title>AAOH</title>
+</head>
+<body style="
+    background-color: #1a1a2e; 
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 400px;">
+    <header class="header-container">
+        <img class="logo img" src="images/logos/logo.png" style="width: 200px; height: 200px; vertical-align: middle;" alt="AAOH Logo">
+        <div class="logo" style="background-color: #16213e;">
+            Adventure Guild store
+        </div>
+        <nav class="navigation-bar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+            <a style="position: relative;">
+                <img src="images/icons/cart-icon.png" alt="Cart Icon" style="width:40px; height:40px; vertical-align: middle;">
+                <div class="label js-cart-elements">
+
+                </div>
+            </a>
+        </nav>
+
+        <nav class="categories-bar">
+            <div class="adventure-toolbar-con">
+                <button class="category-button" id="adventure-button"><img src="images/icons/Adventure.png" alt="Adventure Icon" class="category-icon"></button>
+                <div class="tooltipA">Adventure</div>
+            </div>
+            <div class="rpg-toolbar-con">
+                <button class="category-button" id="rpg-button"><img src="images/icons/Rpg.png" alt="Rpg icon" class="category-icon"></button>
+                <div class="tooltipR">RPG</div>
+            </div>
+            <div class="soulslike-toolbar-con">
+                <button class="category-button" id="soulslike-button"><img src="images/icons/Soulslike.png" alt="Souls icon" class="category-icon"></button>
+                <div class="tooltipS">Soulslike</div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <div class="product-container js-product-container">
+            
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-logo">Adventure<span>Guild</span></h3>
+                <p>Your ultimate gaming destination</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Categories</h4>
+                <a href="products.html">Adventure</a>
+                <a href="products.html">Rpg</a>
+                <a href="products.html">Soulslike</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>Email: ahmadkmm2@gmail.com</p>
+                <p>Phone: 053 503 1234</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Adventure Guild. All rights reserved.</p>
+        </div>
+    </footer>
+    <script type="module" src="scripts/index.js"></script>
+</body>
+</html>
